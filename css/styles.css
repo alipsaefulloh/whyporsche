@@ -1,0 +1,437 @@
+:root {
+    --darkblue: #06122c;
+    --white: #eeeeee;
+    --darkred: #d90501;
+}
+
+* {
+    box-sizing: border-box;
+}
+html, body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--darkblue)
+}
+html {
+    scroll-behavior: smooth;
+}
+#nav-container {
+    background-color: var(--darkred);
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+.nav-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 60px;
+}
+.nav-flex label, #humberger {
+    display: none;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    opacity: 0.5;
+}
+nav ul li a {
+    display: block;
+    color: black;
+    padding: 0 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 60px;
+}
+nav ul li a:hover {
+    background-color: var(--darkred);
+    color: var(--white);
+    transition: all 0.3s;
+}
+.nav-brand h2 {
+    margin: 14px 0 0 10px;
+    color: var(--white);
+}
+#hero-container {
+    background-image: url(../image/heroimage.jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-attachment: fixed;
+}
+.text {
+    text-align: center;
+    color: var(--white);
+    font-size: 20px;
+}
+.button {
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    background-color: var(--darkred);
+    padding: 10px 20px;
+    color: var(--white);
+    font-size: 16px;
+    border-radius: 10px;
+}
+.button:hover {
+    background-color: var(--white);
+    color: var(--darkblue);
+    transition: all 0.3s;
+}
+main {
+    width: 80%;
+    margin: auto;
+}
+#about h1 {
+    color: var(--darkred);
+    text-align: center;
+    margin-top: 80px;
+}
+#about .about-deskripsi {
+    text-align: center;
+    color: var(--white);
+}
+.about-flex {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 30px auto;
+}
+.about-image, .about-text {
+    width: 50%;
+    margin: 14px;
+}
+.about-text h2 {
+    color: var(--darkred);
+}
+.about-text p {
+    color: var(--white);
+}
+.about-image img {
+    width: 100%;
+    object-fit: cover;
+}
+#services h1 {
+    color: var(--darkred);
+    text-align: center;
+    margin-top: 80px;
+}
+#services .services-deskripsi {
+    text-align: center;
+    color: var(--white);
+}
+.services-flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 30px auto;
+}
+.services-items {
+    width: 25%;
+    text-align: center;
+    padding: 20px 10px;
+}
+.services-items .fas {
+    color: var(--darkred);
+}
+.services-items h3 {
+    color: var(--darkred);
+}
+.services-items p {
+    color: var(--white);
+}
+#catalog h1 {
+    color: var(--darkred);
+    text-align: center;
+    margin-top: 80px;
+}
+.catalog-deskripsi {
+    text-align: center;
+    color: var(--white);
+}
+.catalog-flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+.catalog-items {
+    width: 25%;
+    text-align: center;
+    padding: 20px 10px;
+}
+.catalog-items img {
+    width: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.catalog-items h3 {
+    font-size: 18px;
+    color: var(--darkred);
+    margin: 10px 0;
+}
+.catalog-items p {
+    color: var(--white);
+    font-size: 14px;
+}
+.price-chat-container {
+    border-bottom: 2px solid var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 50px;
+    padding: 5px;
+}
+.price-harga span {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--white);
+}
+.chat-button button {
+    background-color: var(--darkred);
+    color: var(--white);
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+.chat-button button:hover {
+    background-color: var(--white);
+    color: var(--darkblue);
+    transition: all 0.3s;
+}
+#portfolio h1 {
+    color: var(--darkred);
+    text-align: center;
+    margin-top: 80px;
+}
+.portfolio-deskripsi {
+    text-align: center;
+    color: var(--white);
+}
+.portfolio-flex {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 30px auto;
+}
+.portfolio-items {
+    width: 25%;
+    padding: 5px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+.portfolio-items img {
+    width: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.portfolio-items img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+#contact h1 {
+    margin-top: 80px;
+    color: var(--darkred);
+    text-align: center;
+}
+.contact-deskripsi {
+    text-align: center;
+    color: var(--white);
+}
+.contact-flex {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px auto;
+    width: 100%;
+}
+.map {
+    width: 60%;
+}
+.map h3 {
+    text-align: center;
+    color: var(--darkred);
+}
+.map iframe {
+    border-radius: 10px;
+}
+.social-media {
+    width: 40%;
+    padding: 10px;
+}
+.social-media h3 {
+    text-align: center;
+    color: var(--darkred);
+}
+.social-icon {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 10px;
+}
+.facebook {
+    background-color: var(--white);
+    color: var(--darkblue);
+}
+.twitter {
+    background-color: var(--white);
+    color: var(--darkblue);
+}
+.instagram {
+    background-color: var(--white);
+    color: var(--darkblue);
+}
+.linkedin {
+    background-color: var(--white);
+    color: var(--darkblue);
+}
+.social-icon:hover {
+    opacity: 0.8;
+}
+.footer-container {
+    margin-top: 60px;
+    color: var(--white);
+    background-color: var(--darkblue);
+    padding: 30px 5px;
+}
+.footer-container a {
+    text-decoration: none;
+    color: var(--white);
+}
+.footer-container a:hover {
+    text-decoration: underline;
+}
+.footer-flex {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.footer-flex section {
+    width: 25%;
+    text-align: center;
+}
+.footer-flex section ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+footer h3 {
+    margin-top: 0;
+}
+.footer-copy-right {
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+.footer-copy-right a:hover {
+    text-decoration: none;
+}
+/* Tablet & Mobile Responsive */
+@media screen and (max-width: 768px) {
+    /* Menampilkan humberger */
+    #nav-container .nav-flex label {
+        display: inline-block;
+        color: var(--white);
+        font-style: normal;
+        font-size: 32px;
+        padding: 8px;
+    }
+    /* Menyusun menu menjadi vertikal */
+    #nav-container .nav-flex {
+        width: 100%;
+    }
+    nav ul {
+        flex-direction: column;
+        width: 150px;
+        position: absolute;
+        top: 60px;
+        left: 0;
+    }
+    nav ul li a {
+        display: block;
+        background-color: var(--white);
+        padding: 0 30px;
+    }
+    /* Memindahkan posisi brand ke kanan & diperkecil */
+    .nav-brand h2 {
+        position: absolute;
+        right: 20px;
+    }
+    /* Menampilkan & menyembunyikan humberger */
+    #nav-container nav {
+        display: none;
+    }
+    #nav-container .nav-flex input:checked ~ nav {
+        display: flex;
+    }
+    .about-flex {
+        flex-direction: column;
+    }
+    .about-image, .about-text {
+        width: auto;
+    }
+    /* Services menjadi 2 baris ke bawah*/
+    .services-items {
+        width: 50%;
+    }
+    /* Catalog menjadi 2 baris ke bawah */
+    .catalog-items {
+        width: 50%;
+    }
+    /* Portfolio menjadi 2 baris ke bawah */
+    .portfolio-items {
+        width: 50%;
+    }
+    /* Contact menjadi 2 baris ke bawah */
+    .contact-flex {
+        flex-direction: column;
+    }
+    .map, .social-media {
+        width: 100%;
+    }
+    /* Footer menjadi 2 baris ke bawah */
+    .footer-flex section {
+        width: 48%;
+        margin-top: 5px;
+    }
+}
+/* Mobile Responsive */
+@media screen and (max-width: 481px) {
+    /* Services menjadi 1 baris ke bawah */
+    .services-items {
+        width: 100%;
+    }
+    /* Catalog menjadi 1 baris ke bawah */
+    .catalog-items {
+        width: 100%;
+    }
+    /* Portfolio menjadi 1 baris ke bawah */
+    .portfolio-items {
+        width: 100%;
+    }
+    /* Footer menjadi 1 baris ke bawah */
+    .footer-flex section {
+        width: 100%;
+        margin-top: 5px;
+    }
+}
