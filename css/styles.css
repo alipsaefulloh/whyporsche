@@ -47,7 +47,7 @@ nav ul li a {
     line-height: 60px;
 }
 nav ul li a:hover {
-    background-color: var(--darkred);
+    background-color: var(--darkblue);
     color: var(--white);
     transition: all 0.3s;
 }
@@ -56,7 +56,7 @@ nav ul li a:hover {
     color: var(--white);
 }
 #hero-container {
-    background-image: url(../image/heroimage.jpg);
+    background-image: url(../image/heroporsche.jpg);
     height: 100vh;
     background-repeat: no-repeat;
     background-size: cover;
@@ -64,11 +64,24 @@ nav ul li a:hover {
     flex-direction: column;
     justify-content: center;
     background-attachment: fixed;
+    position: relative;
+}
+#hero-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 0;
 }
 .text {
+    position: relative;
+    z-index: 0;
     text-align: center;
     color: var(--white);
-    font-size: 20px;
+    font-size: 20px;;
 }
 .button {
     text-decoration: none;
@@ -79,10 +92,12 @@ nav ul li a:hover {
     color: var(--white);
     font-size: 16px;
     border-radius: 10px;
+    z-index: 1;
+    position: relative;
 }
 .button:hover {
-    background-color: var(--white);
-    color: var(--darkblue);
+    background-color: var(--darkblue);
+    color: var(--white);
     transition: all 0.3s;
 }
 main {
@@ -113,70 +128,72 @@ main {
 }
 .about-text p {
     color: var(--white);
+    text-align: justify;
 }
 .about-image img {
     width: 100%;
     object-fit: cover;
+    border-radius: 20px;
 }
-#services h1 {
+#why-porsche h1 {
     color: var(--darkred);
     text-align: center;
     margin-top: 80px;
 }
-#services .services-deskripsi {
+#why-porsche .why-porsche-deskripsi {
     text-align: center;
     color: var(--white);
 }
-.services-flex {
+.why-porsche-flex {
     width: 100%;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     margin: 30px auto;
 }
-.services-items {
+.why-porsche-items {
     width: 25%;
     text-align: center;
     padding: 20px 10px;
 }
-.services-items .fas {
+.why-porsche-items .fas, .fa-solid {
     color: var(--darkred);
 }
-.services-items h3 {
+.why-porsche-items h3 {
     color: var(--darkred);
 }
-.services-items p {
+.why-porsche-items p {
     color: var(--white);
 }
-#portfolio h1 {
+#gallery h1 {
     color: var(--darkred);
     text-align: center;
     margin-top: 80px;
 }
-.portfolio-deskripsi {
+.gallery-deskripsi {
     text-align: center;
     color: var(--white);
 }
-.portfolio-flex {
+.gallery-flex {
     width: 100%;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
     margin: 30px auto;
 }
-.portfolio-items {
+.gallery-items {
     width: 25%;
     padding: 5px;
     overflow: hidden;
     border-radius: 5px;
 }
-.portfolio-items img {
+.gallery-items img {
     width: 100%;
-    border-radius: 5px;
+    border-radius: 10px;
     object-fit: cover;
     transition: transform 0.5s ease, opacity 0.5s ease;
 }
-.portfolio-items img:hover {
+.gallery-items img:hover {
     transform: scale(1.1);
     opacity: 0.8;
 }
@@ -189,25 +206,10 @@ main {
     text-align: center;
     color: var(--white);
 }
-.contact-flex {
-    display: flex;
-    justify-content: space-between;
-    margin: 30px auto;
-    width: 100%;
-}
-.map {
-    width: 60%;
-}
-.map h3 {
-    text-align: center;
-    color: var(--darkred);
-}
-.map iframe {
-    border-radius: 10px;
-}
 .social-media {
     width: 40%;
     padding: 10px;
+    margin: auto;
 }
 .social-media h3 {
     text-align: center;
@@ -307,7 +309,7 @@ footer h3 {
     }
     nav ul li a {
         display: block;
-        background-color: var(--darkblue);
+        background-color: var(--darkred);
         padding: 0 30px;
         color: var(--white);
     }
@@ -329,19 +331,19 @@ footer h3 {
     .about-image, .about-text {
         width: auto;
     }
-    /* Services menjadi 2 baris ke bawah*/
-    .services-items {
+    /* Why Porsche menjadi 2 baris ke bawah*/
+    .why-porsche-items {
         width: 50%;
     }
-    /* Portfolio menjadi 2 baris ke bawah */
-    .portfolio-items {
+    /* Gallery menjadi 2 baris ke bawah */
+    .gallery-items {
         width: 50%;
     }
     /* Contact menjadi 2 baris ke bawah */
     .contact-flex {
         flex-direction: column;
     }
-    .map, .social-media {
+    .social-media {
         width: 100%;
     }
     /* Footer menjadi 2 baris ke bawah */
@@ -352,12 +354,12 @@ footer h3 {
 }
 /* Mobile Responsive */
 @media screen and (max-width: 481px) {
-    /* Services menjadi 1 baris ke bawah */
-    .services-items {
+    /* Why Porsche menjadi 1 baris ke bawah */
+    .why-porsche-items {
         width: 100%;
     }
-    /* Portfolio menjadi 1 baris ke bawah */
-    .portfolio-items {
+    /* Gallery menjadi 1 baris ke bawah */
+    .gallery-items {
         width: 100%;
     }
     /* Footer menjadi 1 baris ke bawah */
