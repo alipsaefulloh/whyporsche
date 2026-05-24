@@ -14,7 +14,7 @@ A simple and responsive Porsche-themed landing page built with pure **HTML5** an
 ## 🗂️ Project Structure
 
 ```
-porschelandingpage/
+whyporsche/
 ├── index.html
 ├── css/
 │   └── styles.css
